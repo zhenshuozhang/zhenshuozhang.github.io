@@ -29,8 +29,11 @@ My current research focuses on training algorithms in machine learning and data 
 # 📝 Publications
 
 - Improved Quantization-Aware Training Around Saddle Points Using Boundary-Aware Gradient
+
   **Zhenshuo Zhang**, Tianyu Lu, Hongyang R. Zhang
+
   **AAAI 2027**
+  
 
 - Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution
 
